@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/home_nav"
+        android:title="Home"
+        android:icon="@drawable/home_ic"
+        />
+
+
+    <item
+        android:id="@+id/tour_plan_nav"
+        android:title="Tour plan"
+        android:icon="@drawable/calendar_ic"
+        />
+
+
+    <item
+        android:id="@+id/reporting_nav"
+        android:title="Reporting"
+        android:icon="@drawable/reporting_ic"
+        />
+
+
+
+
+    <item
+        android:id="@+id/orderFlow_nav"
+        android:title="Order flow"
+        android:icon="@drawable/cart_ic"
+        />
+
+
+
+    <item
+        android:id="@+id/user_nav"
+        android:title="User"
+        android:icon="@drawable/user_ic"
+        />
+
+
+
+</menu>

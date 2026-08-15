@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/bottom_sheet_bg"
+    android:paddingBottom="30dp"
+    android:paddingTop="10dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingHorizontal="20dp">
+
+        <View
+            android:layout_width="40dp"
+            android:layout_height="4dp"
+            android:layout_gravity="center_horizontal"
+            android:background="#CBD5E0"
+            android:layout_marginBottom="16dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Visit Full Report"
+            android:textColor="#1493A5"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="16dp"/>
+
+        <TextView
+            android:id="@+id/tvDetailsDocName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Dr. Name"
+            android:textColor="#1A202C"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/tvDetailsHospital"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Hospital Name"
+            android:textColor="#4A5568"
+            android:textSize="14sp"
+            android:layout_marginTop="2dp"/>
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="#E2E8F0"
+            android:layout_marginVertical="12dp"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#F7FAFC"
+            android:padding="12dp">
+
+            <TextView
+                android:id="@+id/tvDetailsTime"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="🕒 Visit Time: 11:22 PM"
+                android:textColor="#2D3748"
+                android:textSize="14sp"/>
+
+            <TextView
+                android:id="@+id/tvDetailsWith"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="👥 Accompanied By: Manager"
+                android:textColor="#2D3748"
+                android:textSize="14sp"
+                android:layout_marginTop="6dp"/>
+
+            <TextView
+                android:id="@+id/tvDetailsStatus"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="⏳ Status: Unchecked"
+                android:textColor="#2D3748"
+                android:textSize="14sp"
+                android:layout_marginTop="6dp"
+                android:textStyle="bold"/>
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Promoted Products"
+            android:textColor="#1A202C"
+            android:textSize="15sp"
+            android:textStyle="bold"
+            android:layout_marginTop="16dp"/>
+
+        <TextView
+            android:id="@+id/tvDetailsProducts"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Mehurica, Taylo"
+            android:textColor="#4A5568"
+            android:textSize="14sp"
+            android:layout_marginTop="4dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Samples Given"
+            android:textColor="#1A202C"
+            android:textSize="15sp"
+            android:textStyle="bold"
+            android:layout_marginTop="14dp"/>
+
+        <TextView
+            android:id="@+id/tvDetailsSamples"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Medi"
+            android:textColor="#4A5568"
+            android:textSize="14sp"
+            android:layout_marginTop="4dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Doctor's Feedback / Remarks"
+            android:textColor="#1A202C"
+            android:textSize="15sp"
+            android:textStyle="bold"
+            android:layout_marginTop="14dp"/>
+
+        <TextView
+            android:id="@+id/tvDetailsRemarks"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="No remarks written."
+            android:textColor="#4A5568"
+            android:textSize="14sp"
+            android:layout_marginTop="4dp"
+            android:background="#FFFAF0"
+            android:padding="10dp"
+            android:textStyle="italic"/>
+
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "604035862234",
+    "firebase_url": "https://medicsbiocare-d671c-default-rtdb.firebaseio.com",
+    "project_id": "medicsbiocare-d671c",
+    "storage_bucket": "medicsbiocare-d671c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:604035862234:android:db9a462a6eaa41632e5fe3",
+        "android_client_info": {
+          "package_name": "com.jitu.medicsbiocare"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD4CogBea6BS2gaYfGUeWNDh2GoPc43v_A"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
